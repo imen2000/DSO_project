@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+openpyxl
+python-multipart
+xlrd>=2.0.1
+requests
+datetime

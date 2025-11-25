@@ -1,0 +1,22 @@
+<FlexRequest>
+  <SenderDomain>dso</SenderDomain>
+  <RecipientDomain>aggr</RecipientDomain>
+  <TimeStamp>2024-10-25T08:57:49.474603Z</TimeStamp>
+  <MessageID>6</MessageID>
+  <ConversationID>0</ConversationID>
+  <Revision>0</Revision>
+  <ISP-Duration>PT15M</ISP-Duration>
+  <Period>
+    <start>2024-10-25T00:00:00Z</start>
+    <end>2024-10-25T23:59:59Z</end>
+  </Period>
+  <CongestionPoint>ec1_pilot</CongestionPoint>
+  <ExpirationDateTime>2025-10-25T08:57:49.474603Z</ExpirationDateTime>
+  <ISP>
+    <Disposition>requested</Disposition>
+    <MinPower>1000</MinPower>
+    <MaxPower>133.08519182653367</MaxPower>
+    <Start>0.0</Start>
+    <Duration>23.0</Duration>
+  </ISP>
+</FlexRequest>

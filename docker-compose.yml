@@ -1,0 +1,20 @@
+services:
+  dso_emulator:
+    build: .
+    container_name: dso_emulator_container
+    #restart: always
+    volumes:
+      - ./data:/app/data
+
+    environment:
+      - TZ=Europe/Paris  
+    command: python main.py
+
+#  cron:
+#    image: alpine
+#    container_name: cron_job
+#    volumes:
+#      - ./cronjobs:/etc/crontabs
+#      - ./logs:/var/log/cron
+#    entrypoint: crond -f -l 2
+#

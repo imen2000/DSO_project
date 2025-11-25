@@ -1,0 +1,12 @@
+﻿entity,type,asset_id,energy_community,lat,long,time_zone,time_zone_keyword
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-Pleiades-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,Pleiades,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-ChemistryFaculty-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,ChemistryFaculty,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-VetFaculty-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,VetFaculty,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-WorkSciencesFaculty-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,WorkSciencesFaculty,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-ComputerScienceFaculty-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,ComputerScienceFaculty,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-PsicologyFaculty-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,PsicologyFaculty,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-MathematicsFacultyandGeneralLecturingBuilding-MachineryRoom-GlobalMeter-1-activeEnergyImport,DeviceMeasurement,MathematicsFacultyandGeneralLecturingBuilding1,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-MathematicsFacultyandGeneralLecturingBuilding-MachineryRoom-GlobalMeter-2-activeEnergyImport,DeviceMeasurement,MathematicsFacultyandGeneralLecturingBuilding2,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-GeneralLibrary-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,GeneralLibrary,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-GinerRiosLecturingBuilding-MachineryRoom-GlobalMeter-activeEnergyImport,DeviceMeasurement,GinerRiosLecturingBuilding,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain
+urn:ngsi-ld:DeviceMeasurement:UMU-POC-NorthLecturingBuilding-MachineryRoom-GlobalMeter-LineaAlimentacionGeneral-activeEnergyImport,DeviceMeasurement,NorthLecturingBuilding,urn:ngsi-ld:EnergyCommunity:UMU-POC,38.004845,-1.17356,Europe/Murcia,Spain

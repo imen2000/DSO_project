@@ -1,0 +1,2 @@
+# Lancer le conteneur Docker à minuit chaque jour
+10 14 * * * docker start dso_emulator_container
